@@ -1,4 +1,4 @@
-﻿namespace Array_dz
+﻿namespace OOP_dz
 {
 
     class Freezer
